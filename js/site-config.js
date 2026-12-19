@@ -18,15 +18,23 @@ window.SITE = {
   ],
   "bodies": [
     [
-      "juan",
-      "卷"
+      "benji",
+      "本纪"
+    ],
+    [
+      "biao",
+      "表"
+    ],
+    [
+      "zhi",
+      "志"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 105 篇目录",
+  "catalogTitle": "共 113 篇目录",
   "readerTabLabel": "篇",
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 105,
+  "totalChapters": 113,
   "totalVolumes": 210,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "据元代实录与后妃功臣传仓促成书。",
